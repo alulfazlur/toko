@@ -16,7 +16,7 @@ export const ProductCard = ({ product }: { product: ProductSummary }) => (
                         src={product.image.url}
                         alt={product.image.alt ?? product.name}
                         fill
-                        sizes="(min-2idth: 1024px) 25vw, 50vw"
+                        sizes="(min-width: 1024px) 25vw, 50vw"
                         className="object-cover transition duration-300 group-hover:scale-105"
                     />
                 )}

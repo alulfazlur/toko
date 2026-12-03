@@ -24,7 +24,7 @@ export const getProductSummaries = async (locale: Locale): Promise<ProductSummar
 
 export const getProductDetail = cache(async (slug: string, locale: Locale): Promise<ProductDetail> => {
     const data = await executeGraphql(productDetailDocument, {
-        variables: { slug, channel: env.SALEOR_CHANNEL, languageCode: saleorLanguageCode[locale], first: 12 },
+        variables: { slug, channel: env.SALEOR_CHANNEL, languageCode: saleorLanguageCode[locale] },
         cache: "catalog",
     });
 
