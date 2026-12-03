@@ -18,7 +18,7 @@ export const LocaleSwitcher = () => {
 
     const onChange = (value: string) => {
         if (!hasLocale(routing.locales, value)) {
-            throw new Error(`Unknown locale: ${locale}`);
+            throw new Error(`Unknown locale: ${value}`);
         }
         router.replace(pathname, { locale: value })
     }
