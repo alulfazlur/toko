@@ -10,7 +10,8 @@
     "Product": {
         "chooseVariant": "Pilih varian",
         "addToCart": "Tambah ke keranjang",
-        "adding": "Menambahkan..."
+        "adding": "Menambahkan...",
+        "quantity": "Jumlah"
     },
     "Cart": {
         "title": "Keranjang",

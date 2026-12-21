@@ -10,7 +10,8 @@
     "Product": {
         "chooseVariant": "Choose a variant",
         "addToCart": "Add to cart",
-        "adding": "Adding..."
+        "adding": "Adding...",
+        "quantity": "Quantity"
     },
     "Cart": {
         "title": "Cart",

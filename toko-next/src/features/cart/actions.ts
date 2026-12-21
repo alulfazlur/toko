@@ -14,9 +14,18 @@ const readField = (formData: FormData, key: string): string => {
     return value;
 };
 
+const parsedQuantity = (value: string): number => {
+    const quantity = Number(value);
+    if (!Number.isInteger(quantity) || quantity < 1 || quantity > 99) {
+        throw new Error(`Quantity must be an integer from 1 to 99, got: ${value}`);
+    }
+    return quantity;
+};
+
 export const addToCart = async (formData: FormData): Promise<void> => {
     const locale = toLocale(await getLocale());
-    await addLine(readField(formData, "variantId"), 1, locale);
+    const quantity = parsedQuantity(readField(formData, "quantity"));
+    await addLine(readField(formData, "variantId"), quantity, locale);
     redirect({ href: "/cart", locale });
 };
 
